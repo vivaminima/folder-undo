@@ -12,6 +12,8 @@ We tried it ourselves, in a real Claude Code window. We wiped a docs folder with
 
 **This free version is a one-time trial: it restores once on each PC.** To keep restoring, use [Folder Undo Pro](https://vivastory4.gumroad.com/l/folder-undo-pro?utm_source=github-readme).
 
+**Want every Pro tool?** [Pro - Everything](https://vivastory4.gumroad.com/l/pro-everything?utm_source=github-readme&utm_campaign=bundle) puts all 16 in one bundle for $49, one payment.
+
 ## Try it free (one restore)
 
 - It copies your files before every delete, every time.
